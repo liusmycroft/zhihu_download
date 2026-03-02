@@ -1,0 +1,41 @@
+2026-02-14 13:37:42,105 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://30.18.70.16:5000
+2026-02-14 13:37:42,105 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-14 13:38:25,170 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://30.18.70.16:5000
+2026-02-14 13:38:25,170 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-14 13:57:14,554 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://30.18.70.16:5000
+2026-02-14 13:57:14,554 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-14 14:05:49,125 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:05:49] "GET / HTTP/1.1" 200 -
+2026-02-14 14:05:50,960 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:05:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-14 14:05:56,437 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:05:56] "GET /get-cookies HTTP/1.1" 200 -
+2026-02-14 14:05:56,464 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:05:56] "GET /static/img/step1.png HTTP/1.1" 200 -
+2026-02-14 14:05:56,465 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:05:56] "GET /static/img/step2.png HTTP/1.1" 200 -
+2026-02-14 14:08:18,218 - zhihu_parser - ERROR - HTTP error occurred: 403 Client Error: Forbidden for url: https://zhuanlan.zhihu.com/p/645308153
+2026-02-14 14:08:18,219 - zhihu_parser - ERROR - Error parsing article https://zhuanlan.zhihu.com/p/645308153: 403 Client Error: Forbidden for url: https://zhuanlan.zhihu.com/p/645308153
+2026-02-14 14:08:18,219 - zhihu_parser - ERROR - Error processing URL https://zhuanlan.zhihu.com/p/645308153: 403 Client Error: Forbidden for url: https://zhuanlan.zhihu.com/p/645308153
+2026-02-14 14:08:18,219 - web_app - ERROR - Error processing zhihu URL https://zhuanlan.zhihu.com/p/645308153: 403 Client Error: Forbidden for url: https://zhuanlan.zhihu.com/p/645308153
+2026-02-14 14:08:18,225 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:08:18] "POST / HTTP/1.1" 200 -
+2026-02-14 14:09:41,374 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:09:41] "GET /get-cookies HTTP/1.1" 200 -
+2026-02-14 14:09:41,395 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:09:41] "[36mGET /static/img/step1.png HTTP/1.1[0m" 304 -
+2026-02-14 14:09:41,396 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:09:41] "[36mGET /static/img/step2.png HTTP/1.1[0m" 304 -
+2026-02-14 14:09:57,028 - zhihu_parser - INFO - Successfully parsed article: (20250701)再讲两句仓位管理希望这是最后一次提到这个话题了_Undefined
+2026-02-14 14:09:57,041 - web_app - INFO - Successfully processed https://zhuanlan.zhihu.com/p/645308153, title: (20250701)再讲两句仓位管理希望这是最后一次提到这个话题了_Undefined
+2026-02-14 14:09:57,052 - zhihu_parser - INFO - Successfully parsed article: (20250701)再讲两句仓位管理希望这是最后一次提到这个话题了_Undefined
+2026-02-14 14:09:57,052 - web_app - INFO - Successfully processed https://zhuanlan.zhihu.com/p/645308153, title: (20250701)再讲两句仓位管理希望这是最后一次提到这个话题了_Undefined
+2026-02-14 14:09:57,052 - web_app - ERROR - Error creating zip file: [Errno 2] No such file or directory: 'zhihu/zhihu/(20250701)再讲两句仓位管理希望这是最后一次提到这个话题了_Undefined.md'
+2026-02-14 14:09:57,053 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:09:57] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2026-02-14 14:09:57,056 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:09:57] "POST / HTTP/1.1" 200 -
+2026-02-14 14:10:41,775 - zhihu_parser - INFO - Successfully parsed article: (20251205)一进场就浮亏怎么办你的择时真的是正向优化吗_Undefined
+2026-02-14 14:10:41,775 - web_app - INFO - Successfully processed https://zhuanlan.zhihu.com/p/1958650935359285227, title: (20251205)一进场就浮亏怎么办你的择时真的是正向优化吗_Undefined
+2026-02-14 14:10:41,778 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:10:41] "POST / HTTP/1.1" 200 -
+2026-02-14 14:11:55,594 - zhihu_parser - INFO - Successfully parsed answer: (20250701)如果央行一笔勾销地方债可行么_Undefined
+2026-02-14 14:11:55,594 - web_app - INFO - Successfully processed https://www.zhihu.com/question/50011944/answer/3076369822, title: (20250701)如果央行一笔勾销地方债可行么_Undefined
+2026-02-14 14:11:55,597 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:11:55] "POST / HTTP/1.1" 200 -

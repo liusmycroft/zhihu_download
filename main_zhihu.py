@@ -497,7 +497,7 @@ class ZhihuParser:
 
 
 if __name__ == "__main__":
-    cookies = "your cookies here"
+    cookies = "SESSIONID=UnDb8WVFh9XWGoKxq3FsmBQ9ehjEGpi04YZ8L8Kv2n9; JOID=U10cA0l38FJwUd7zMzNzCUfO8o8hIoQxGjy5zAwcnztNPu6yd9j7yRhW1vY4ibqR0YnaOryE60ffJQYcUxJAUco=; osd=VFESAU9w_FxyV9n_PTF1DkvA8IkmLoozHDu1wg4amDdDPOi1e9b5zx9a2PQ-jraf04_dNrKG7UDTKwQaVB5OU8w=; _zap=960d4c00-9f51-48b2-9efe-23fd2b3dcf97; d_c0=HPeToY8texqPTvqAUqFHrs4Co_6knL2OnUg=|1747722932; edu_user_uuid=edu-v1|2d331494-ca24-400b-ab74-eb61cdb3ebe4; _xsrf=1kGXLEa4baihuOD3STERXR9ue5J4pwF3; z_c0=2|1:0|10:1770108447|4:z_c0|92:Mi4xb3hXR0F3QUFBQUFjOTVPaGp5MTdHaVlBQUFCZ0FsVk5BUDVkYWdER1ZrUmRxS082ZGhTTnIzX3VhOHdFWk14OVVB|f7d64368c55f9a631a772751be1cef018eea79e81f53bf0a15afd82d51438d38; captcha_session_v2=2|1:0|10:1770362282|18:captcha_session_v2|88:WTYxSzZqV0xnT0FKdHdSaG5XQ1RGMTRrTG9WZ2x6MmVnb1BDNDVDU3lKU0FwUXhIYmpMM0hNQ2p1V2ZHdW9Lbg==|868932e698addaeee7a6130e3c789e874c6f5a0e298ef3ef29dbf3ddd1a51757; __zse_ck=005_=OJ=wmhiXOb1o9aG6haGnRkmiUnLa4sKRltga5OitFvH0Gh6odGJN5EWTQ1TVa2qhNyGAgaGlo5bGMCkHUw7xZflvDi756TJEJF6lwByoNNB1LbziyzZbOSeqIHu6yc9-lTnmDgkC5Pa90scJaOBGkA+6keXJBAyRo27vHylSI1rRe8jU+rHjZDN6DD62wZJ8N+BsRrd/lBCb90LqI6xUSrmTb4PtK+MmZtm/UmDPmzidBPbQ6x6vldn9zWBe2GAP; Hm_lvt_98beee57fd2ef70ccdd5ca52b9740c49=1770001313,1770097360,1770608286,1771048471; HMACCOUNT=331775FE61B5451E; Hm_lpvt_98beee57fd2ef70ccdd5ca52b9740c49=1771049237; BEC=ec64a27f4feb1b29e8161db426d61998"
 
     # 回答
     # url = "https://www.zhihu.com/question/362131975/answer/2182682685"
@@ -509,8 +509,74 @@ if __name__ == "__main__":
     # url = "https://www.zhihu.com/zvideo/1493715983701831680"
 
     # 专栏
-    url = "https://www.zhihu.com/column/c_1796502192443777024"
+    # url = "https://www.zhihu.com/column/c_1796502192443777024"
 
-    # hexo_uploader=True 表示在公式前后加上 {% raw %} {% endraw %}，以便 hexo 正确解析
-    parser = ZhihuParser(cookies)
-    parser.judge_type(url)
+    urls = [
+        "https://zhuanlan.zhihu.com/p/1969307789743588210",
+        "https://zhuanlan.zhihu.com/p/714315555",
+        "https://zhuanlan.zhihu.com/p/671967279/",
+        "https://zhuanlan.zhihu.com/p/27906716872",
+        "https://zhuanlan.zhihu.com/p/1944809418110800789/",
+        "https://www.zhihu.com/question/308088754/answer/103001261733",
+        "https://zhuanlan.zhihu.com/p/1929987529140048384/",
+        "https://www.zhihu.com/question/418378495/answer/1957012096362476489",
+        "https://zhuanlan.zhihu.com/p/683712993/",
+        "https://zhuanlan.zhihu.com/p/683826807",
+        "https://zhuanlan.zhihu.com/p/693089215",
+        "https://www.zhihu.com/question/337519430/answer/3064286145",
+        "https://zhuanlan.zhihu.com/p/15870073358",
+        "https://zhuanlan.zhihu.com/p/645308153",
+        "https://zhuanlan.zhihu.com/p/667864978",
+        "https://zhuanlan.zhihu.com/p/15245623630",
+        "https://zhuanlan.zhihu.com/p/1954836871722038081",
+        "https://zhuanlan.zhihu.com/p/663223639",
+        "https://zhuanlan.zhihu.com/p/553404643",
+        "https://zhuanlan.zhihu.com/p/670077448",
+        "https://zhuanlan.zhihu.com/p/671675496",
+        "https://zhuanlan.zhihu.com/p/596413328",
+        "https://www.zhihu.com/question/320412295/answer/2288404031",
+        "https://zhuanlan.zhihu.com/p/7639517905",
+        "https://zhuanlan.zhihu.com/p/659720478",
+        "https://zhuanlan.zhihu.com/p/620840847",
+        "https://zhuanlan.zhihu.com/p/620855403",
+        "https://zhuanlan.zhihu.com/p/623855558",
+        "https://www.zhihu.com/question/416603410/answer/3083521959",
+        "https://zhuanlan.zhihu.com/p/635294798",
+        "https://zhuanlan.zhihu.com/p/20641982765",
+        "https://zhuanlan.zhihu.com/p/1916800354785403367/",
+        "https://www.zhihu.com/question/654579609/answer/116557485467",
+        "https://www.zhihu.com/question/659355007/answer/3544171255",
+        "https://zhuanlan.zhihu.com/p/682069370",
+        "https://zhuanlan.zhihu.com/p/1933154598920623810",
+        "https://zhuanlan.zhihu.com/p/572774127",
+        "https://zhuanlan.zhihu.com/p/573423118",
+        "https://zhuanlan.zhihu.com/p/576798825",
+        "https://www.zhihu.com/question/21382418/answer/2541312229",
+        "https://zhuanlan.zhihu.com/p/427877227",
+        "https://www.zhihu.com/question/25738675/answer/1946531737",
+        "https://zhuanlan.zhihu.com/p/718743442",
+        "https://www.zhihu.com/question/475138607/answer/2044038979",
+        "https://zhuanlan.zhihu.com/p/567362464",
+        "https://www.zhihu.com/question/58152485/answer/2701589943",
+        "https://www.zhihu.com/question/60003550/answer/2619188435",
+        "https://www.zhihu.com/pin/1550645632540614657",
+        "https://www.zhihu.com/question/617732981/answer/3171437218",
+        "https://www.zhihu.com/question/35163926/answer/2482986754",
+        "https://zhuanlan.zhihu.com/p/468894649",
+        "https://zhuanlan.zhihu.com/p/469702393",
+        "https://zhuanlan.zhihu.com/p/1905573229059372526",
+        "https://zhuanlan.zhihu.com/p/499659697",
+        "https://www.zhihu.com/question/1896846135957644613/answer/1897048494230967576?write",
+        "https://zhuanlan.zhihu.com/p/554171920",
+        "https://www.zhihu.com/question/50011944/answer/3076369822",
+        "https://zhuanlan.zhihu.com/p/1919734459634292341",
+        "https://zhuanlan.zhihu.com/p/1950516490399900149"
+    ]
+
+    for url in urls:
+        try:
+            # hexo_uploader=True 表示在公式前后加上 {% raw %} {% endraw %}，以便 hexo 正确解析
+            parser = ZhihuParser(cookies)
+            parser.judge_type(url)
+        except ValueError:
+            print(ValueError) 
